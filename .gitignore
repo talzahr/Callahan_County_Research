@@ -1,8 +1,30 @@
+# Boilerplate stuff
 .git/
 __pycache__/
 .__pycache__/
 .venv/
 venv/
+env/
 
 .env
 
+# Video files should be referenced and linked only due to their size.
+# If you have a local video file, post on YouTube and unlist if preferred.
+# Otherwise, email it to me as a Google Drive attachment. Added these
+# filters so I can maintain a local archive of them.
+.mp4
+.mov
+.avi
+.wmv
+.flv
+.f4v
+.mkv
+.webm
+.h264
+.MPEG-2
+.MPEG2
+.3gp
+.3g2
+.ogv
+.m4v
+.ProRes
