@@ -39,5 +39,5 @@ Feel free to submit an issue report.
 
 ## Copyright claims
 
-Feel free to send me an email to the Github private email redirect  
-at `54084333+talzahr@users.noreply.github.com`
+Feel free to make a post in the to the Github Discussions for this repo  
+above or at [this Discussions link](https://github.com/talzahr/Callahan_County_Research/discussions/1)
