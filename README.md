@@ -20,9 +20,9 @@ be under a new license. See [LICENSE](LICENSE)
 
 ## Contributing
 
-Feel free to submit a pull request to this repo with relevent historical  
-documentations or sources. I welcome all information on the history of  
-the county!
+I welcome you to submit a pull request to this repo with relevent historical  
+documentations or sources. All information on the history of the county is  
+welcomed.
 
 Append *SOURCES.md* with the filename/link and appropriate citation, refer  
 to the established formatting used within the file.
@@ -35,7 +35,7 @@ or to a URL of the license/permissions/terms.
 
 ## Disputing accuracy of analysis or providence of source material
 
-Feel free to submit an issue report.
+Please submit an issue report.
 
 ## Copyright claims
 
